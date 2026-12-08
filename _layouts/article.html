@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="{{ site.lang | default: 'en' }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ page.title | escape }} | {{ site.title | escape }}</title>
+  <meta name="description" content="{{ page.summary | escape }}">
+  <link rel="canonical" href="{{ page.url | absolute_url }}">
+  <link rel="stylesheet" href="{{ '/assets/css/font.css' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
+  <style>
+    main { max-width: 760px; margin: 2rem auto; padding: 0 1rem; }
+    .example { border: 1px solid; border-radius: .5rem; padding: 1rem; margin: 1.5rem 0; }
+    mjx-container[display="true"] { overflow-x: auto; overflow-y: hidden; }
+  </style>
+  <script>
+    window.MathJax = { tex: { macros: { bm: ["\\boldsymbol{#1}", 1] } } };
+  </script>
+  <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-chtml.js"></script>
+</head>
+<body>
+  <main>
+    <p><a href="{{ '/' | relative_url }}">{{ site.title | escape }}</a></p>
+    <article>
+      <h1>{{ page.title | escape }}</h1>
+      <p><time datetime="{{ page.date | date: '%Y-%m-%d' }}">{{ page.date | date: '%B %-d, %Y' }}</time></p>
+      {{ content }}
+    </article>
+  </main>
+</body>
+</html>
