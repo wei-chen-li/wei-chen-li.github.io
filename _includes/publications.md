@@ -35,20 +35,20 @@
       {% if link.pdf %}
       <a href="{{ link.pdf }}" class="btn btn-sm z-depth-0" role="button" target="_blank" rel="noopener">PDF</a>
       {% endif %}
+      {% if link.page %}
+      <a href="{{ link.page }}" class="btn btn-sm z-depth-0" role="button" target="_blank" rel="noopener">Project Page</a>
+      {% endif %}
       {% if link.code %}
       <a href="{{ link.code }}" class="btn btn-sm z-depth-0" role="button" target="_blank" rel="noopener">Code</a>
       {% endif %}
-      {% if link.page %}
-      <a href="{{ link.page }}" class="btn btn-sm z-depth-0" role="button" target="_blank" rel="noopener">Project Page</a>
+      {% if link.video %}
+      <a href="{{ link.video | escape }}" class="btn btn-sm z-depth-0" role="button" target="_blank" rel="noopener">Video</a>
       {% endif %}
       {% if link.bibtex %}
       <a href="{{ link.bibtex }}" class="btn btn-sm z-depth-0" role="button" target="_blank" rel="noopener">BibTex</a>
       {% endif %}
       {% if link.notes %}
       <strong><i class="notes">{{ link.notes }}</i></strong>
-      {% endif %}
-      {% if link.video %}
-      <a href="{{ link.video | escape }}" class="btn btn-sm z-depth-0" role="button" target="_blank" rel="noopener">Video</a>
       {% endif %}
       {% if link.others %}
       {{ link.others }}
