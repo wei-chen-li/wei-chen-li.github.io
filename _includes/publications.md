@@ -17,7 +17,19 @@
   </div>
   <div class="col-sm-9">
     <div class="title">{% assign title_url = link.doi | default: link.pdf %}{% if title_url %}<a href="{{ title_url | escape }}">{{ link.title }}</a>{% else %}{{ link.title }}{% endif %}</div>
-    <div class="author">{{ link.authors }}</div>
+    <div class="author">
+      {%- for author in link.authors -%}
+        {%- unless forloop.first %}, {% endunless -%}
+        {%- assign author_url = site.data.authors[author] -%}
+        {%- if author == site.title -%}
+          <em>{{ author | escape }}</em>
+        {%- elsif author_url -%}
+          <a href="{{ author_url | escape }}">{{ author | escape }}</a>
+        {%- else -%}
+          {{ author | escape }}
+        {%- endif -%}
+      {%- endfor -%}
+    </div>
     <div class="periodical"><em>{{ link.conference }}</em></div>
     <div class="links">
       {% if link.pdf %}

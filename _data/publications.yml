@@ -1,6 +1,6 @@
 main:
   - title: "Lifted multiple shooting for parallel-in-time contact-rich trajectory optimization"
-    authors: "<em>Wei-Chen Li</em>, <a href=\"https://glenchou.github.io/\">Glen Chou</a>"
+    authors: ["Wei-Chen Li", "Glen Chou"]
     conference: "arXiv preprint arXiv:2611.28512, 2026"
     image: "/assets/img/publication_preview/li2026lifted.gif"
     pdf: "https://arxiv.org/pdf/2611.28512"
@@ -9,8 +9,8 @@ main:
     doi: "https://doi.org/10.48550/arXiv.2611.28512"
 
   - title: "Robustness without Wrinkles: Parallel Simulation & Robust MPC for Certified Deformable Manipulation"
-    authors: "<em>Wei-Chen Li</em>, <a href=\"https://www.linkedin.com/in/jfang301/\">Jeffrey Fang</a>, Sasanka Polisetti, Yuexi Song, <a href=\"https://glenchou.github.io/\">Glen Chou</a>"
-    conference: "Proceedings of The 10th Conference on Robot Learning (CoRL), 2026"
+    authors: ["Wei-Chen Li", "Jeffrey Fang", "Sasanka Polisetti", "Yuexi Song", "Glen Chou"]
+    conference: "Proceedings of The 10th Conference on Robot Learning, 2026"
     conference_short: "CoRL"
     image: "/assets/img/publication_preview/li2026robustness.gif"
     pdf: "https://arxiv.org/pdf/2606.14188"
@@ -20,8 +20,8 @@ main:
     video: "https://www.youtube.com/watch?v=glPFcKFUvWo"
 
   - title: "Certified Gradient-Based Contact-Rich Manipulation via Smoothing-Error Reachable Tubes"
-    authors: "<em>Wei-Chen Li</em>, <a href=\"https://glenchou.github.io/\">Glen Chou</a>"
-    conference: "Proceedings of Robotics: Science and Systems (RSS), 2026"
+    authors: ["Wei-Chen Li", "Glen Chou"]
+    conference: "Proceedings of Robotics: Science and Systems, 2026"
     conference_short: "RSS"
     image: "/assets/img/publication_preview/li2026certified.gif"
     pdf: "https://arxiv.org/pdf/2602.09368"
@@ -31,8 +31,8 @@ main:
     video: "https://www.youtube.com/watch?v=LFxi2hkQJyo"
 
   - title: "A Convex Formulation of Compliant Contact Between Filaments and Rigid Bodies"
-    authors: "<em>Wei-Chen Li</em>, <a href=\"https://glenchou.github.io/\">Glen Chou</a>"
-    conference: "2026 IEEE International Conference on Robotics and Automation (ICRA)"
+    authors: ["Wei-Chen Li", "Glen Chou"]
+    conference: "2026 IEEE International Conference on Robotics and Automation"
     conference_short: "ICRA"
     image: "/assets/img/publication_preview/li2026convex.gif"
     pdf: "https://arxiv.org/pdf/2509.13434"
@@ -41,7 +41,7 @@ main:
     video: "https://www.youtube.com/watch?v=wnrnlKkI7yQ"
 
   - title: "Eddy Current Defect Tomography Using a Hybrid Binary Vector Recovery Algorithm"
-    authors: "<em>Wei-Chen Li</em>, <a href=\"https://scholar.google.com/citations?user=AAqvkMUAAAAJ\">Chun-Yeon Lin</a>"
+    authors: ["Wei-Chen Li", "Chun-Yeon Lin"]
     conference: "IEEE/ASME Transactions on Mechatronics, 2025"
     conference_short: "TMECH"
     image: "/assets/img/publication_preview/li2025eddy.png"
@@ -50,7 +50,7 @@ main:
     doi: "https://doi.org/10.1109/TMECH.2025.3565800"
 
   - title: "Sparse Magnetic Array for the Imaging of Defects in Multilayer Metals"
-    authors: "<em>Wei-Chen Li</em>, <a href=\"https://scholar.google.com/citations?user=AAqvkMUAAAAJ\">Chun-Yeon Lin</a>"
+    authors: ["Wei-Chen Li", "Chun-Yeon Lin"]
     conference: "IEEE Sensors Journal, 2024"
     image: "/assets/img/publication_preview/li2024sparse.png"
     pdf: "https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10487644"
@@ -58,7 +58,7 @@ main:
     doi: "https://doi.org/10.1109/JSEN.2024.3381623"
 
   - title: "Extension of Compressive Sampling to Binary Vector Recovery for Model-Based Defect Imaging"
-    authors: "<em>Wei-Chen Li</em>, <a href=\"https://scholar.google.com/citations?user=AAqvkMUAAAAJ\">Chun-Yeon Lin</a>"
+    authors: ["Wei-Chen Li", "Chun-Yeon Lin"]
     conference: "arXiv preprint arXiv:2412.01055, 2024"
     image: "/assets/img/publication_preview/li2024extension.png"
     pdf: "https://arxiv.org/pdf/2412.01055"
