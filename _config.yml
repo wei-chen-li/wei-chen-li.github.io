@@ -1,18 +1,19 @@
 title: Wei-Chen Li
+position: Robotics research
 email: wli777@gatech.edu
-description: Research by Wei-Chen Li on differentiable simulation and control through contact.
-lang: en
 
-url: https://wei-chen-li.github.io
-baseurl: ""
+description: Research by Wei-Chen Li on formal planning for manipulation.
 canonical: https://wei-chen-li.github.io/
+
+google_scholar: https://scholar.google.com/citations?user=kk9RPBMAAAAJ
+cv_link: ./assets/pdf/Wei-Chen_Li_CV.pdf
+github_link: https://github.com/wei-chen-li
+linkedin: https://www.linkedin.com/in/wei-chen-li
 
 avatar: ./assets/img/prof_pic.jpg
 favicon: ./assets/img/icon.png
 favicon_dark: ./assets/img/icon.png
-cv_link: ./assets/pdf/Wei-Chen_Li_CV.pdf
-google_scholar: https://scholar.google.com/citations?user=kk9RPBMAAAAJ
-github_link: https://github.com/wei-chen-li
+
 auto_dark_mode: true
 enable_footnote: false
 
